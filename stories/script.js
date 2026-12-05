@@ -199,7 +199,7 @@ const translations = {
     eyebrow: 'Kleine Geschichten, große Gedanken',
     heroTitle: 'Willkommen in unserer kleinen Geschichtenwelt',
     heroText:
-      'Dies ist ein kleines Hobby von uns. Aus Erlebnissen, besonderen Momenten und Ideen entstehen liebevoll erzählte Geschichten – besonders für Kinder.',
+      'Diese kleine Geschichtenwelt ist unser gemeinsames Herzensprojekt. Aus Erlebnissen, besonderen Momenten und Ideen entstehen liebevoll erzählte Geschichten – besonders für Kinder.',
     explore: 'Geschichten entdecken ↓',
     collectionLabel: 'Unsere Sammlung',
     collectionTitle: 'Geschichten zum Träumen',
@@ -217,7 +217,7 @@ const translations = {
     agesTitle: 'Für kleine und große Zuhörer',
     agesText:
       'Unsere Geschichten sind ungefähr für Kinder von 5 bis 12 Jahren gedacht – zum Vorlesen, Selberlesen und Zuhören.',
-    freeTitle: 'Kostenlos zum Teilen',
+    freeTitle: 'Kostenlos genießen und teilen',
     freeText:
       'Du darfst die Geschichten kostenlos lesen, herunterladen, anhören und an andere weitergeben. Bitte nenne dabei unsere Sammlung.',
     contactLabel: 'Erzähl uns deine Idee',
@@ -235,12 +235,12 @@ const translations = {
       'This is a small hobby of ours. We turn experiences, special moments, and ideas into lovingly told stories – especially for children.',
     explore: 'Explore the stories ↓',
     collectionLabel: 'Our collection',
-    collectionTitle: 'Stories to dream about',
+    collectionTitle: 'Stories to Dream With',
     collectionHint: 'Listen, read and download for free',
     listen: '▶ Listen',
     read: '📖 Open PDF',
     download: '↓ Download',
-    age: 'Suggested from age',
+    age: 'Recommended for ages',
     share: 'Share',
     shareCopied: 'Link copied!',
     shareCopy: 'Copy link',
@@ -254,7 +254,7 @@ const translations = {
     freeText:
       'You are welcome to read, download, listen to and share these stories for free. Please credit our collection when sharing.',
     contactLabel: 'Tell us your idea',
-    contactTitle: 'What story should we tell as our next story?',
+    contactTitle: 'What story should we tell next?',
     contactText:
       'Have a wish, a special experience, or a story idea? We would love to hear from you through the contact form on our main website.',
     contactButton: 'Go to contact form ↗',
@@ -775,7 +775,7 @@ function render() {
               ${t.age} ${story.age}
               ${language === 'de'
                 ? 'Jahren'
-                : 'years'}
+                : '+'}
             </span>
 
             <button
@@ -873,8 +873,8 @@ function render() {
           >
             ${
               language === 'de'
-                ? 'Die Audiodatei konnte nicht geladen werden. Bitte prüfe den Dateinamen und den stories-Ordner.'
-                : 'Audio could not be loaded. Check the filename and stories folder.'
+                ? 'Die Audiodatei ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.'
+                : 'This story’s audio is temporarily unavailable. Please try again later.'
             }
           </p>
 
@@ -1027,6 +1027,8 @@ document.querySelectorAll(
     if (language === button.dataset.lang) return;
 
     language = button.dataset.lang;
+    const shared = /^#story-([a-z0-9]+)-(de|en)$/.exec(window.location.hash);
+    if (shared) history.replaceState(null, '', '#story-' + shared[1] + '-' + language);
 
     localStorage.setItem(
       'story-language',
