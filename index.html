@@ -549,6 +549,10 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
       }
       reason.addEventListener("change", syncNewsletter);
       software.addEventListener("change", () => { if (isNewsletter() && software.value !== "JustLive") reason.value = ""; syncNewsletter(); });
+      if (new URLSearchParams(window.location.search).get("newsletter") === "justlive") {
+        software.value = "JustLive";
+        reason.value = "JustLive Newsletter Request";
+      }
       syncNewsletter();
       form.addEventListener("submit", async function (e) {
         e.preventDefault();
