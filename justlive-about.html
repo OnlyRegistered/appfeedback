@@ -851,6 +851,8 @@ For questions about JustLive, please use the contact section on our main website
 </div>
 </div>
 
+<div aria-live="polite" style="text-align:center;padding:18px;color:#c7cbd0;background:#202124;">👁 JustLive About page visits: <strong id="justlive-visitor-count" style="color:#4fc3f7;">—</strong></div>
+
 <div class="footer">
 
 © JustLive — A Spaxsum™ project | Development: OnlyRegistered
@@ -884,5 +886,35 @@ window.addEventListener("scroll", function () {
 }, { passive: true });
 </script>
 
+<script>
+(async function () {
+  const output = document.getElementById('justlive-visitor-count');
+  if (!output) return;
+  const base = 'https://kgowygqzqvoyajwmqzja.supabase.co';
+  const key = 'sb_publishable_r8DHRiQHHh5sEZHu-xHz6w_mwgixKpO';
+  const page = 'about';
+  const sessionKey = 'onlyregistered-justlive-' + page + '-counted';
+  try {
+    if (!sessionStorage.getItem(sessionKey)) {
+      const recorded = await fetch(base + '/rest/v1/rpc/record_justlive_page_visit', {
+        method: 'POST',
+        headers: { 'apikey': key, 'Content-Type': 'application/json' },
+        body: JSON.stringify({p_page: page})
+      });
+      if (!recorded.ok) throw new Error('Visitor count update failed');
+      sessionStorage.setItem(sessionKey, '1');
+    }
+    const response = await fetch(base + '/rest/v1/justlive_page_visits?select=visits&page_key=eq.' + page, {
+      headers: {apikey: key},
+      cache: 'no-store'
+    });
+    if (!response.ok) throw new Error('Visitor count read failed');
+    const rows = await response.json();
+    if (rows.length) output.textContent = Number(rows[0].visits).toLocaleString('en-GB');
+  } catch (error) {
+    console.warn('JustLive visitor counter:', error);
+  }
+})();
+</script>
 </body>
 </html>
