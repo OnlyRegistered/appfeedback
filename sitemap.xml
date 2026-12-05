@@ -4,25 +4,34 @@
   <!-- Description: Main website homepage -->
   <url>
     <loc>https://onlyregistered.github.io/appfeedback/</loc>
-    <lastmod>2026-07-21</lastmod>
+    
   </url>
 
   <!-- Description: Projects overview page -->
   <url>
     <loc>https://onlyregistered.github.io/appfeedback/projects.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    
   </url>
 
   <!-- Description: Feedback page -->
 <url>
   <loc>https://onlyregistered.github.io/appfeedback/feedback.html</loc>
-  <lastmod>2026-07-21</lastmod>
+  
 </url>
 
   <!-- Description: Support and contact page -->
   <url>
     <loc>https://onlyregistered.github.io/appfeedback/support.html</loc>
-    <lastmod>2026-07-21</lastmod>
+    
   </url>
 
+  <url>
+    <loc>https://onlyregistered.github.io/appfeedback/justlive-about.html</loc>
+  </url>
+  <url>
+    <loc>https://onlyregistered.github.io/appfeedback/justlive-development.html</loc>
+  </url>
+  <url>
+    <loc>https://onlyregistered.github.io/appfeedback/stories/</loc>
+  </url>
 </urlset>
