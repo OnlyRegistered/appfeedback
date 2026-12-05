@@ -772,10 +772,7 @@ function render() {
           <div class="story-badges">
 
             <span class="age">
-              ${t.age} ${story.age}
-              ${language === 'de'
-                ? 'Jahren'
-                : '+'}
+              ${language === 'de' ? `${t.age} ${story.age} Jahren` : `${t.age} ${story.age}+`}
             </span>
 
             <button
