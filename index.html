@@ -445,6 +445,10 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
 <div id="justlive-newsletter-info" hidden style="margin:12px 0;">
 <p><strong>JustLive Newsletter</strong> — Receive exclusive behind-the-scenes development insights, selected gameplay previews not published on our website, and Early Access announcements.</p>
 <label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="newsletter_consent" value="I agree to receive JustLive newsletter emails" disabled style="width:auto;"> I agree to receive JustLive newsletter emails from OnlyRegistered. I can withdraw my consent by contacting OnlyRegistered.</label>
+<p><strong>Optional: Future JustLive gameplay testing (Windows PC only)</strong></p>
+<p>If selected, we may create a test account for you and email you an invitation when testing becomes available. Registration does not guarantee access.</p>
+<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="test_account_consent" value="I agree to test account creation and testing invitations" disabled style="width:auto;"> I would like to be considered for gameplay testing and agree to the creation of a test account and email invitations.</label>
+<label>Preferred player name<input type="text" name="player_name" maxlength="40" placeholder="Your preferred in-game name" disabled></label>
 </div>
 <label>Your Message<textarea name="message" rows="7" placeholder="Please describe your question, bug report, feature request, feedback, or suggestion..." required></textarea> </label> 
 <a id="contact-link" href="mailto:OnlyRegistered@yandex.com">Problems using the contact form? Click here to send us an email instead.</a> 
@@ -544,9 +548,17 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
         consent.disabled = !active;
         consent.required = active;
         if (!active) consent.checked = false;
+        const testConsent = form.elements.test_account_consent;
+        const playerName = form.elements.player_name;
+        testConsent.disabled = !active;
+        if (!active) testConsent.checked = false;
+        playerName.disabled = !active || !testConsent.checked;
+        playerName.required = active && testConsent.checked;
+        if (playerName.disabled) playerName.value = "";
         message.required = !active;
         submit.textContent = active ? "Request Newsletter Subscription" : "📨 Send a Message";
       }
+      form.elements.test_account_consent.addEventListener("change", syncNewsletter);
       reason.addEventListener("change", syncNewsletter);
       software.addEventListener("change", () => { if (isNewsletter() && software.value !== "JustLive") reason.value = ""; syncNewsletter(); });
       if (new URLSearchParams(window.location.search).get("newsletter") === "justlive") {
