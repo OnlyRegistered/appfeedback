@@ -32,13 +32,13 @@ https://onlyregistered.github.io/appfeedback/
 
 ## Currently in Development
 
-The following projects are currently being developed:
+The following projects are at different stages of development:
 
-### Playlist Index Manager
+### Playlist Index Manager — Temporarily Paused
 
 A desktop application designed to organize personal music collections and simplify playlist creation across different platforms.
 
-### Hotspot Toggle
+### Hotspot Toggle — Temporarily Cancelled
 
 A lightweight Windows utility designed to make managing the Windows Mobile Hotspot faster and easier.
 
