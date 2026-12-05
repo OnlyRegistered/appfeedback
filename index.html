@@ -326,7 +326,7 @@
         <h3 class="card-title">JustLive</h3>
 
         <p class="card-desc">
-            A zombie survival game where infection is not the end. Become infected, lose your humanity, and fight for a way back.
+            A zombie survival game where infection is not the end. Explore an open-world island, gather resources and create your own survival story.
         </p>
 
         <div class="card-actions">
@@ -426,6 +426,7 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
     <option>Playlist Index Manager</option>
     <option>Hotspot Toggle</option>
     <option>JustLive</option>
+    <option>WhatsPortal</option>
     <option>Website</option>
     <option>Other</option>
   </select>
@@ -434,13 +435,17 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
       <label>What is your reason for contacting us?<select name="reason" required> 
             <option value="" disabled selected>Select a reason</option> 
             <option>Bug Report</option> <option>Feature Request</option> 
-            <option>General Contact</option> <option>Join the Team</option> 
+            <option>General Contact</option> <option>JustLive Newsletter Request</option> 
             <option>Support</option> <option>Stories for Little Dreamers</option>
               <option>Question</option> <option>Other</option> 
       </select> 
 </label> 
 </div> 
 
+<div id="justlive-newsletter-info" hidden style="margin:12px 0;">
+<p><strong>JustLive Newsletter</strong> — Receive exclusive behind-the-scenes development insights, selected gameplay previews not published on our website, and Early Access announcements.</p>
+<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="newsletter_consent" value="I agree to receive JustLive newsletter emails" disabled style="width:auto;"> I agree to receive JustLive newsletter emails from OnlyRegistered. I can withdraw my consent by contacting OnlyRegistered.</label>
+</div>
 <label>Your Message<textarea name="message" rows="7" placeholder="Please describe your question, bug report, feature request, feedback, or suggestion..." required></textarea> </label> 
 <a id="contact-link" href="mailto:OnlyRegistered@yandex.com">Problems using the contact form? Click here to send us an email instead.</a> 
 <button type="submit" class="btn btn-primary btn-block">📨 Send a Message</button> 
@@ -525,6 +530,26 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
     // Contact form
     const form = document.getElementById("contact-form");
     if (form) {
+      const reason = form.elements.reason;
+      const software = form.elements.software;
+      const consent = form.elements.newsletter_consent;
+      const info = document.getElementById("justlive-newsletter-info");
+      const message = form.elements.message;
+      const submit = form.querySelector('button[type="submit"]');
+      const isNewsletter = () => reason.value === "JustLive Newsletter Request";
+      function syncNewsletter() {
+        const active = isNewsletter();
+        if (active) software.value = "JustLive";
+        info.hidden = !active;
+        consent.disabled = !active;
+        consent.required = active;
+        if (!active) consent.checked = false;
+        message.required = !active;
+        submit.textContent = active ? "Request Newsletter Subscription" : "📨 Send a Message";
+      }
+      reason.addEventListener("change", syncNewsletter);
+      software.addEventListener("change", () => { if (isNewsletter() && software.value !== "JustLive") reason.value = ""; syncNewsletter(); });
+      syncNewsletter();
       form.addEventListener("submit", async function (e) {
         e.preventDefault();
         try {
@@ -534,8 +559,9 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
             body: new FormData(form)
           });
 if (r.ok) {
-    alert("✅ Thank you!\n\nYour message has been sent successfully.\n\nWe appreciate your feedback and will respond as soon as possible.");
+    alert(isNewsletter() ? "Thank you! Your JustLive newsletter request has been received. Subscription is subject to confirmation." : "✅ Thank you!\n\nYour message has been sent successfully.\n\nWe appreciate your feedback and will respond as soon as possible.");
     form.reset();
+    syncNewsletter();
 } else {
     alert("⚠️ Your message could not be sent.\n\nPlease try again in a few minutes.");
 }
