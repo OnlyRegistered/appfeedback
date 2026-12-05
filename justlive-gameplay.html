@@ -1,0 +1,485 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JustLive Gameplay</title><style>
+
+body {
+
+    font-family: Segoe UI, Arial, sans-serif;
+
+    background:#202124;
+
+    color:white;
+
+    margin:0;
+
+    padding:25px;
+
+}
+
+
+*,
+*::before,
+*::after {
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+
+.header {
+
+    background:#252526;
+
+    border:1px solid #3c3c3c;
+
+    border-radius:8px;
+
+    padding:30px;
+
+    margin-bottom:20px;
+
+}
+
+
+.logo {
+
+    color:#4fc3f7;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+}
+
+
+.tagline {
+
+    color:#aaaaaa;
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
+
+
+
+/* ==========================
+   LAYOUT
+========================== */
+
+
+.app {
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+
+.sidebar {
+
+    width:230px;
+
+    flex-shrink:0;
+
+    background:#252526;
+
+    border:1px solid #3c3c3c;
+
+    border-radius:8px;
+
+    padding:15px;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.sidebar a {
+
+    text-decoration:none;
+
+    display:block;
+
+}
+
+
+.sidebar h3 {
+
+    color:#4fc3f7;
+
+}
+
+
+.sidebar button {
+
+
+    width:100%;
+
+
+    background:#1e1e1e;
+
+
+    color:white;
+
+
+    border:1px solid #555;
+
+
+    border-radius:4px;
+
+
+    padding:10px;
+
+
+    margin-top:10px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.sidebar button:hover {
+
+
+    background:#0078d7;
+
+
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+
+.main {
+
+    flex:1;
+
+}
+
+
+.panel {
+
+
+    background:#252526;
+
+
+    border:1px solid #3c3c3c;
+
+
+    border-radius:8px;
+
+
+    padding:25px;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+h1 {
+
+    color:#4fc3f7;
+
+}
+
+
+h2 {
+
+    color:#4fc3f7;
+
+}
+
+
+h3 {
+
+    color:white;
+
+}
+
+
+p {
+
+    color:#dddddd;
+
+    line-height:1.7;
+
+}
+
+
+
+/* ==========================
+   HERO
+========================== */
+
+
+.hero {
+
+
+    background:#1e1e1e;
+
+
+    border:1px solid #0078d7;
+
+
+}
+
+
+
+.hero h1 {
+
+
+    font-size:42px;
+
+
+}
+
+
+
+
+/* ==========================
+   GRID
+========================== */
+
+
+.grid {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:15px;
+
+
+}
+
+
+
+.card {
+
+
+    background:#1e1e1e;
+
+
+    border:1px solid #444;
+
+
+    border-radius:8px;
+
+
+    padding:18px;
+
+
+}
+
+
+
+.card:hover {
+
+
+    border-color:#0078d7;
+
+
+}
+
+
+
+.card-title {
+
+
+    color:#4fc3f7;
+
+
+    font-size:18px;
+
+
+    font-weight:bold;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+/* ==========================
+   STATUS BOX
+========================== */
+
+
+.status {
+
+
+    background:#1e1e1e;
+
+
+    border-left:4px solid #0078d7;
+
+
+}
+
+
+
+/* ==========================
+   BUTTON
+========================== */
+
+
+.button {
+
+
+    display:inline-block;
+
+
+    background:#0078d7;
+
+
+    color:white;
+
+
+    padding:13px 25px;
+
+
+    border-radius:5px;
+
+
+    text-decoration:none;
+
+
+    margin-top:15px;
+
+
+}
+
+
+
+.button:hover {
+
+
+    background:#1590f0;
+
+
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+
+.footer {
+
+
+    text-align:center;
+
+
+    color:#777;
+
+
+    margin-top:30px;
+
+
+    font-size:12px;
+
+
+}
+
+/* Back to top button */
+
+.to-top {
+    position: fixed;
+
+    left: 22px;
+    bottom: 22px;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #0078d7;
+    color: #ffffff;
+
+    border: none;
+    cursor: pointer;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    box-shadow: 0 6px 20px #0006;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transform: translateY(20px);
+
+    transition:
+        opacity .25s ease,
+        transform .25s ease,
+        background .15s ease;
+
+    z-index: 100;
+}
+
+.to-top.show {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.to-top:hover {
+    background: #1590f0;
+}
+
+.to-navigation{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+    text-decoration: none;
+    color: #4fc3f7;
+    
+    line-height:1;
+    padding:0;
+}
+
+.to-navigation::first-letter{
+    transform:translateY(2px);
+}
+
+
+.main{min-width:0}.showgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.showgrid .card{padding:10px}.showgrid img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:5px;display:block}.showgrid h3{font-size:15px;color:#4fc3f7;margin:9px 0 4px}.showgrid p{font-size:13px;line-height:1.45;margin:0}.sidebar a{padding:10px;margin-top:8px;border:1px solid #555;border-radius:4px;color:white;background:#1e1e1e}.sidebar a:hover{background:#0078d7}.preview{color:#aaa;font-size:13px}@media(max-width:700px){body{padding:12px}.app{display:block}.sidebar{width:100%;margin-bottom:15px}.showgrid{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}</style><meta name="description" content="Discover the JustLive survival journey, airborne arrival, wildlife, crafting, base building and planned gameplay systems."><link rel="canonical" href="https://onlyregistered.github.io/appfeedback/justlive-gameplay.html"></head><body><header class="header"><div class="logo">JustLive</div><div class="tagline">A zombie survival game where infection is not the end.</div></header><div class="app"><nav class="sidebar"><h3><img src="assets/JustLive.png" width="40" height="40" alt=""> JustLive</h3><a href="#arrival">Your survival begins in the sky</a><a href="#survival">Start with nothing. Learn to survive.</a><a href="#wildlife">Wildlife, hunting and fishing</a><a href="#crafting">Gather, craft and build</a><a href="#deliveries">Airdrops and special deliveries</a><a href="#rewards">Challenges, coins and equipment</a><a href="#players">Other survivors and the island's rules</a><a href="#death">Death, insurance and the zombie threat</a><a href="justlive-about.html">About JustLive</a><a href="justlive-showcase.html">Showcase</a><a href="justlive-development.html">Development Page</a><a href="./?newsletter=justlive#feedback">Subscribe to Newsletter</a><a href="./#feedback">Contact</a><a href="./">Home</a></nav><main class="main"><section class="panel hero"><h1>JustLive Gameplay</h1><p>Your destination. Your decisions. Your survival.</p><p>Begin with nothing and create your own survival story on an open-world island. Explore, gather, craft and build a life while facing wildlife, other survivors and the zombie threat.</p><p>This page describes the intended gameplay experience, including features already introduced and systems still under development. See the Development page for current progress.</p></section><section class="panel" id="arrival"><h2>Your survival begins in the sky</h2><p>Every first arrival and every new life after death begins aboard an aircraft above the island. Jump, steer your descent and use your parachute to choose where to land. You are not tied to fixed ground spawn points. Returning to an existing life does not trigger another airborne arrival.</p></section><section class="panel" id="survival"><h2>Start with nothing. Learn to survive.</h2><p>You arrive without clothing or survival equipment. Gather your first resources and craft the essential tools that unlock further crafting. Protect these tools carefully: losing them can interrupt your progress. Find clothing, food and water, sleep and recover, and manage injuries as you face hostile players and zombies.</p></section><section class="panel" id="wildlife"><h2>Wildlife, hunting and fishing</h2><p>Hunt wildlife for food and animal materials needed for crafting, fish in lakes, and catch wild horses for transportation. Animals respond to their surroundings: birds fly across the island and may gather around carcasses, mosquitoes can follow and bother you, and fireflies bring a glow to the night.</p></section><section class="panel" id="crafting"><h2>Gather, craft and build</h2><p>Explore forests, mountains, towns and abandoned locations. Harvest wood, collect natural resources and recover scrap metal from abandoned, non-drivable vehicles. Craft useful equipment, search supply containers and establish your own base to store belongings and create a home.</p></section><section class="panel" id="deliveries"><h2>Airdrops and special deliveries</h2><p>Occasional airborne deliveries are planned to bring additional supplies and equipment to the island. Decide whether to seek out a delivery or continue your own journey; other survivors may be looking for the same supplies.</p></section><section class="panel" id="rewards"><h2>Challenges, coins and equipment</h2><p>Optional tasks are designed to offer fresh objectives even when playing alone. Successful challenges earn JustLive coins, which can be saved or used to purchase equipment instead of crafting it yourself. The challenge and purchasing systems are part of the planned gameplay economy.</p></section><section class="panel" id="players"><h2>Other survivors and the island's rules</h2><p>Communicate, cooperate, exchange resources or defend yourself against hostile players. Your actions have consequences: certain offences can lead to imprisonment, and other survivors can interact with imprisoned players. Multiplayer synchronization and the justice system continue to be developed and tested.</p></section><section class="panel" id="death"><h2>Death, insurance and the zombie threat</h2><p>Fight to survive against zombies and the risk of infection. Death is designed to cost you your possessions and base unless you have arranged survival insurance using earned coins. Insurance is a planned way to protect your achievements. Infection is not necessarily the end of your story.</p></section><section class="panel"><h2>Discover more of JustLive</h2><p>Explore selected game models in the Showcase or follow the development journey.</p><a class="button" href="justlive-showcase.html">View Showcase</a> <a class="button" href="justlive-development.html">Development Status</a> <a class="button" href="./?newsletter=justlive#feedback">Subscribe to JustLive Newsletter</a><p>For questions or further information, please contact us through our main website.</p><a class="button" href="./#feedback">Contact JustLive</a></section></main></div><footer class="footer">&copy; JustLive — A Spaxsum&trade; project | Development: OnlyRegistered</footer></body></html>
