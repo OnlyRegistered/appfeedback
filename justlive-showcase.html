@@ -1,0 +1,485 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JustLive Showcase</title><style>
+
+body {
+
+    font-family: Segoe UI, Arial, sans-serif;
+
+    background:#202124;
+
+    color:white;
+
+    margin:0;
+
+    padding:25px;
+
+}
+
+
+*,
+*::before,
+*::after {
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+
+.header {
+
+    background:#252526;
+
+    border:1px solid #3c3c3c;
+
+    border-radius:8px;
+
+    padding:30px;
+
+    margin-bottom:20px;
+
+}
+
+
+.logo {
+
+    color:#4fc3f7;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+}
+
+
+.tagline {
+
+    color:#aaaaaa;
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
+
+
+
+/* ==========================
+   LAYOUT
+========================== */
+
+
+.app {
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+
+.sidebar {
+
+    width:230px;
+
+    flex-shrink:0;
+
+    background:#252526;
+
+    border:1px solid #3c3c3c;
+
+    border-radius:8px;
+
+    padding:15px;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.sidebar a {
+
+    text-decoration:none;
+
+    display:block;
+
+}
+
+
+.sidebar h3 {
+
+    color:#4fc3f7;
+
+}
+
+
+.sidebar button {
+
+
+    width:100%;
+
+
+    background:#1e1e1e;
+
+
+    color:white;
+
+
+    border:1px solid #555;
+
+
+    border-radius:4px;
+
+
+    padding:10px;
+
+
+    margin-top:10px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.sidebar button:hover {
+
+
+    background:#0078d7;
+
+
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+
+.main {
+
+    flex:1;
+
+}
+
+
+.panel {
+
+
+    background:#252526;
+
+
+    border:1px solid #3c3c3c;
+
+
+    border-radius:8px;
+
+
+    padding:25px;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+h1 {
+
+    color:#4fc3f7;
+
+}
+
+
+h2 {
+
+    color:#4fc3f7;
+
+}
+
+
+h3 {
+
+    color:white;
+
+}
+
+
+p {
+
+    color:#dddddd;
+
+    line-height:1.7;
+
+}
+
+
+
+/* ==========================
+   HERO
+========================== */
+
+
+.hero {
+
+
+    background:#1e1e1e;
+
+
+    border:1px solid #0078d7;
+
+
+}
+
+
+
+.hero h1 {
+
+
+    font-size:42px;
+
+
+}
+
+
+
+
+/* ==========================
+   GRID
+========================== */
+
+
+.grid {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:15px;
+
+
+}
+
+
+
+.card {
+
+
+    background:#1e1e1e;
+
+
+    border:1px solid #444;
+
+
+    border-radius:8px;
+
+
+    padding:18px;
+
+
+}
+
+
+
+.card:hover {
+
+
+    border-color:#0078d7;
+
+
+}
+
+
+
+.card-title {
+
+
+    color:#4fc3f7;
+
+
+    font-size:18px;
+
+
+    font-weight:bold;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+/* ==========================
+   STATUS BOX
+========================== */
+
+
+.status {
+
+
+    background:#1e1e1e;
+
+
+    border-left:4px solid #0078d7;
+
+
+}
+
+
+
+/* ==========================
+   BUTTON
+========================== */
+
+
+.button {
+
+
+    display:inline-block;
+
+
+    background:#0078d7;
+
+
+    color:white;
+
+
+    padding:13px 25px;
+
+
+    border-radius:5px;
+
+
+    text-decoration:none;
+
+
+    margin-top:15px;
+
+
+}
+
+
+
+.button:hover {
+
+
+    background:#1590f0;
+
+
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+
+.footer {
+
+
+    text-align:center;
+
+
+    color:#777;
+
+
+    margin-top:30px;
+
+
+    font-size:12px;
+
+
+}
+
+/* Back to top button */
+
+.to-top {
+    position: fixed;
+
+    left: 22px;
+    bottom: 22px;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #0078d7;
+    color: #ffffff;
+
+    border: none;
+    cursor: pointer;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    box-shadow: 0 6px 20px #0006;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transform: translateY(20px);
+
+    transition:
+        opacity .25s ease,
+        transform .25s ease,
+        background .15s ease;
+
+    z-index: 100;
+}
+
+.to-top.show {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.to-top:hover {
+    background: #1590f0;
+}
+
+.to-navigation{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+    text-decoration: none;
+    color: #4fc3f7;
+    
+    line-height:1;
+    padding:0;
+}
+
+.to-navigation::first-letter{
+    transform:translateY(2px);
+}
+
+
+.main{min-width:0}.showgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.showgrid .card{padding:10px}.showgrid img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:5px;display:block}.showgrid h3{font-size:15px;color:#4fc3f7;margin:9px 0 4px}.showgrid p{font-size:13px;line-height:1.45;margin:0}.sidebar a{padding:10px;margin-top:8px;border:1px solid #555;border-radius:4px;color:white;background:#1e1e1e}.sidebar a:hover{background:#0078d7}.preview{color:#aaa;font-size:13px}@media(max-width:700px){body{padding:12px}.app{display:block}.sidebar{width:100%;margin-bottom:15px}.showgrid{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}</style><meta name="description" content="Explore a selection of JustLive wildlife, equipment, crafting and survival gameplay."><link rel="canonical" href="https://onlyregistered.github.io/appfeedback/justlive-showcase.html"></head><body><header class="header"><div class="logo">JustLive</div><div class="tagline">A zombie survival game where infection is not the end.</div></header><div class="app"><nav class="sidebar"><h3><img src="assets/JustLive.png" width="40" height="40" alt=""> JustLive</h3><a href="#group0">Wildlife</a><a href="#crafting">Crafting Items</a><a href="#group2">Navigation & Travel</a><a href="#group3">Survival Equipment</a><a href="#group4">Weapons</a><a href="#storage">Storage &amp; Loot Boxes</a><a href="#group5">Food &amp; Drinks</a><a href="#group6">Loot Vehicles</a><a href="https://onlyregistered.github.io/appfeedback/justlive-about.html">About JustLive</a><a href="https://onlyregistered.github.io/appfeedback/justlive-development.html">Development Page</a><a href="https://onlyregistered.github.io/appfeedback/?newsletter=justlive#feedback">Subscribe to Newsletter</a><a href="./#feedback">Contact</a><a href="./">Home</a></nav><main class="main"><section class="panel hero"><h1>A First Look Inside JustLive</h1><p>Discover a small selection of the wildlife, vehicles, equipment, crafting items and survival supplies from our current development build. This is only a small taste of the world we are creating.</p><p>Content is subject to change during development. Select any picture to view it in full size.</p><h2>Choose where your survival begins</h2><p>When you enter the island for the first time or begin a new life after death, you start airborne. Choose where to land instead of relying on fixed ground spawn points. Returning to an existing life does not require another airborne arrival.</p><h2>Build your own base</h2><p>Gather resources, craft equipment and establish your own base as you explore and survive the island. Base-building is part of the developing survival experience.</p></section><section class="panel" id="group0"><h2>Wildlife</h2><div class="showgrid"><article class="card"><a href="assets/justlive/deer.png" target="_blank"><img src="assets/justlive/deer.png" alt="Deer" loading="lazy"></a><h3>Deer</h3><p>Wildlife of the island.</p></article><article class="card"><a href="assets/justlive/bighorn.png" target="_blank"><img src="assets/justlive/bighorn.png" alt="Bighorn sheep" loading="lazy"></a><h3>Bighorn sheep</h3><p>Mountain wildlife.</p></article><article class="card"><a href="assets/justlive/buzzard.png" target="_blank"><img src="assets/justlive/buzzard.png" alt="Buzzard" loading="lazy"></a><h3>Buzzard</h3><p>A bird of prey.</p></article><article class="card"><a href="assets/justlive/wild-horse.png" target="_blank"><img src="assets/justlive/wild-horse.png" alt="Wild horse" loading="lazy"></a><h3>Wild horse</h3><p>Wild horses roam the island.</p></article></div></section><section class="panel" id="crafting"><h2>Crafting Items</h2><div class="showgrid"><article class="card"><a href="assets/justlive/bow-corrected.png" target="_blank"><img src="assets/justlive/bow-corrected.png" alt="Bow" loading="lazy"></a><h3>Bow</h3><p>A crafted ranged weapon.</p></article><article class="card"><a href="assets/justlive/small-backpack.png" target="_blank"><img src="assets/justlive/small-backpack.png" alt="Small backpack" loading="lazy"></a><h3>Small backpack</h3><p>Compact backpack for carrying supplies.</p></article><article class="card"><a href="assets/justlive/medium-backpack.png" target="_blank"><img src="assets/justlive/medium-backpack.png" alt="Medium backpack" loading="lazy"></a><h3>Medium backpack</h3><p>Craftable backpack for longer journeys.</p></article><article class="card"><a href="assets/justlive/large-backpack.png" target="_blank"><img src="assets/justlive/large-backpack.png" alt="Large backpack" loading="lazy"></a><h3>Large backpack</h3><p>Craftable backpack with additional capacity.</p></article><article class="card"><a href="assets/justlive/clean-bottle.png" target="_blank"><img src="assets/justlive/clean-bottle.png" alt="Clean water" loading="lazy"></a><h3>Clean water</h3><p>Clean drinking water.</p></article><article class="card"><a href="assets/justlive/dirty-bottle.png" target="_blank"><img src="assets/justlive/dirty-bottle.png" alt="Dirty water" loading="lazy"></a><h3>Dirty water</h3><p>Untreated water.</p></article></div></section><section class="panel" id="group2"><h2>Navigation & Travel</h2><div class="showgrid"><article class="card"><a href="assets/justlive/horse.png" target="_blank"><img src="assets/justlive/horse.png" alt="Horse" loading="lazy"></a><h3>Horse</h3><p>A saddled horse for travelling around the island.</p></article><article class="card"><a href="assets/justlive/compass-background-matched.png" target="_blank"><img src="assets/justlive/compass-background-matched.png" alt="Compass" loading="lazy"></a><h3>Compass</h3><p>Find your direction.</p></article><article class="card"><a href="assets/justlive/binoculars.png" target="_blank"><img src="assets/justlive/binoculars.png" alt="Binoculars" loading="lazy"></a><h3>Binoculars</h3><p>Observe distant surroundings.</p></article><article class="card"><a href="assets/justlive/horse-saddle.png" target="_blank"><img src="assets/justlive/horse-saddle.png" alt="Horse saddle" loading="lazy"></a><h3>Horse saddle</h3><p>Equipment for riding.</p></article></div></section><section class="panel" id="group3"><h2>Survival Equipment</h2><div class="showgrid"><article class="card"><a href="assets/justlive/machete.png" target="_blank"><img src="assets/justlive/machete.png" alt="Machete" loading="lazy"></a><h3>Machete</h3><p>A practical survival tool.</p></article><article class="card"><a href="assets/justlive/knife.png" target="_blank"><img src="assets/justlive/knife.png" alt="Knife" loading="lazy"></a><h3>Knife</h3><p>A compact cutting tool.</p></article><article class="card"><a href="assets/justlive/flashlight.png" target="_blank"><img src="assets/justlive/flashlight.png" alt="Flashlight" loading="lazy"></a><h3>Flashlight</h3><p>Portable illumination.</p></article><article class="card"><a href="assets/justlive/fishing-rod.png" target="_blank"><img src="assets/justlive/fishing-rod.png" alt="Fishing rod" loading="lazy"></a><h3>Fishing rod</h3><p>Equipment for fishing.</p></article></div></section><section class="panel" id="group4"><h2>Weapons</h2><div class="showgrid"><article class="card"><a href="assets/justlive/handgun-corrected.png" target="_blank"><img src="assets/justlive/handgun-corrected.png" alt="Handgun" loading="lazy"></a><h3>Handgun</h3><p>A compact firearm.</p></article><article class="card"><a href="assets/justlive/rifle-corrected.png" target="_blank"><img src="assets/justlive/rifle-corrected.png" alt="Hunting rifle" loading="lazy"></a><h3>Hunting rifle</h3><p>Equipment for hunting.</p></article></div></section><section class="panel" id="storage"><h2>Storage &amp; Loot Boxes</h2><div class="showgrid"><article class="card"><a href="assets/justlive/normal-backpack.png" target="_blank"><img src="assets/justlive/normal-backpack.png" alt="Normal backpack" loading="lazy"></a><h3>Normal backpack</h3><p>A lootable backpack for carrying supplies.</p></article><article class="card"><a href="assets/justlive/supply-box.png" target="_blank"><img src="assets/justlive/supply-box.png" alt="Supply box" loading="lazy"></a><h3>Supply box</h3><p>A container for survival supplies.</p></article><article class="card"><a href="assets/justlive/military-crate.png" target="_blank"><img src="assets/justlive/military-crate.png" alt="Military crate" loading="lazy"></a><h3>Military crate</h3><p>A supply container.</p></article></div></section><section class="panel" id="group5"><h2>Food &amp; Drinks</h2><div class="showgrid"><article class="card"><a href="assets/justlive/apple.png" target="_blank"><img src="assets/justlive/apple.png" alt="Apple" loading="lazy"></a><h3>Apple</h3><p>Food for survival.</p></article><article class="card"><a href="assets/justlive/canned-food.png" target="_blank"><img src="assets/justlive/canned-food.png" alt="Canned food" loading="lazy"></a><h3>Canned food</h3><p>Stored food supplies.</p></article><article class="card"><a href="assets/justlive/meat.png" target="_blank"><img src="assets/justlive/meat.png" alt="Meat" loading="lazy"></a><h3>Meat</h3><p>A food resource.</p></article><article class="card"><a href="assets/justlive/empty-bottle.png" target="_blank"><img src="assets/justlive/empty-bottle.png" alt="Empty bottle" loading="lazy"></a><h3>Empty bottle</h3><p>A container for water.</p></article></div></section><section class="panel" id="group6"><h2>Loot Vehicles</h2><p>Abandoned vehicles cannot be driven. They serve as sources of scrap metal.</p><div class="showgrid"><article class="card"><a href="assets/justlive/abandoned-car.png" target="_blank"><img src="assets/justlive/abandoned-car.png" alt="Abandoned car" loading="lazy"></a><h3>Abandoned car</h3><p>An abandoned vehicle for collecting scrap metal.</p></article><article class="card"><a href="assets/justlive/car-2.png" target="_blank"><img src="assets/justlive/car-2.png" alt="Car — variant 2" loading="lazy"></a><h3>Car — variant 2</h3><p>A non-drivable source of scrap metal.</p></article><article class="card"><a href="assets/justlive/car-3.png" target="_blank"><img src="assets/justlive/car-3.png" alt="Car — variant 3" loading="lazy"></a><h3>Car — variant 3</h3><p>A non-drivable source of scrap metal.</p></article></div></section></main></div><footer class="footer">&copy; JustLive - A Spaxsum&trade; project | Development: OnlyRegistered</footer></body></html>
