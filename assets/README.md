@@ -44,7 +44,7 @@ A lightweight Windows utility designed to make managing the Windows Mobile Hotsp
 
 ### JustLive
 
-A multiplayer zombie survival game focused on exploration, cooperation, and player-driven experiences.
+An open-world zombie survival game focused on exploration and player-driven experiences. The first offline development build has been successfully completed; separate online multiplayer is planned. See the [development page](https://onlyregistered.github.io/appfeedback/justlive-development.html) for current progress.
 
 ## Support
 
