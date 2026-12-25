@@ -480,6 +480,39 @@ ul {
 }
 
 
+
+/* JustLive navigation: current-page sections / links to other pages */
+.sidebar .nav-group-label {
+    color:#b9b9b9;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.055em;
+    text-transform:uppercase;
+    margin:16px 0 6px;
+}
+.sidebar .nav-group-label + a { margin-top:0; }
+.sidebar .nav-group-label.other-pages {
+    border-top:1px solid #4b4b4b;
+    padding-top:14px;
+    margin-top:18px;
+}
+.sidebar a.nav-section,
+.sidebar a.nav-page {
+    display:block;
+    padding:10px;
+    margin-top:8px;
+    border:1px solid #555;
+    border-radius:4px;
+    background:#1e1e1e;
+    text-decoration:none;
+    line-height:1.35;
+}
+.sidebar a.nav-section { color:#03e7fe; border-left:3px solid #03e7fe; }
+.sidebar a.nav-page { color:#fec200; border-left:3px solid #fec200; }
+.sidebar a.nav-section:hover { background:#17343b; border-color:#03e7fe; }
+.sidebar a.nav-page:hover { background:#383015; border-color:#fec200; }
+.sidebar a.nav-section:focus-visible { outline:2px solid #03e7fe; outline-offset:2px; }
+.sidebar a.nav-page:focus-visible { outline:2px solid #fec200; outline-offset:2px; }
 </style>
 
 </head>
@@ -500,69 +533,23 @@ ul {
 <div class="app">
 
 <!-- SIDEBAR -->
-<div class="sidebar">
-
+<nav class="sidebar" aria-label="JustLive navigation">
 <h3>
     <img src="assets/JustLive.png" width="40" height="40" class="app-logo">
 JustLive
 </h3>
-
-<a href="https://onlyregistered.github.io/appfeedback/justlive-about.html">
-<button>
-About JustLive
-</button>
-</a>
-
-<a href="#development-areas">
-<button>
-Current Development Progress
-</button>
-</a>
-
-
-
-
-<a href="#next-steps">
-<button>Next Development Steps</button>
-</a>
-
-<a href="#release-updates">
-<button>
-Release Updates
-</button>
-</a>
-
-<a href="justlive-gameplay.html">
-<button>
-JustLive Gameplay
-</button>
-</a>
-
-<a href="https://onlyregistered.github.io/appfeedback/justlive-showcase.html">
-<button>
-JustLive Showcase
-</button>
-</a>
-
-<a href="https://onlyregistered.github.io/appfeedback/?newsletter=justlive#feedback">
-<button>
-Subscribe to JustLive Newsletter
-</button>
-</a>
-
-<a href="https://onlyregistered.github.io/appfeedback/#feedback">
-<button>
-Contact
-</button>
-</a>
-
-<a href="https://onlyregistered.github.io/appfeedback">
-<button>
-Home
-</button>
-</a>
-
-</div>
+<div class="nav-group-label">On this page</div>
+<a class="nav-section" href="#development-areas">Current Development Progress</a>
+<a class="nav-section" href="#next-steps">Next Development Steps</a>
+<a class="nav-section" href="#release-updates">Release Updates</a>
+<div class="nav-group-label other-pages">Other pages</div>
+<a class="nav-page" href="https://onlyregistered.github.io/appfeedback/justlive-about.html">About JustLive</a>
+<a class="nav-page" href="justlive-gameplay.html">JustLive Gameplay</a>
+<a class="nav-page" href="https://onlyregistered.github.io/appfeedback/justlive-showcase.html">JustLive Showcase</a>
+<a class="nav-page" href="https://onlyregistered.github.io/appfeedback/?newsletter=justlive#feedback">Subscribe to JustLive Newsletter</a>
+<a class="nav-page" href="https://onlyregistered.github.io/appfeedback/#feedback">Contact</a>
+<a class="nav-page" href="https://onlyregistered.github.io/appfeedback">Home</a>
+</nav>
 
 <!-- MAIN -->
 <div class="main" id="main">

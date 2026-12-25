@@ -533,7 +533,71 @@ p {
 }
 
 
-.main{min-width:0}.showgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.showgrid .card{padding:10px}.showgrid img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:5px;display:block}.showgrid h3{font-size:15px;color:#4fc3f7;margin:9px 0 4px}.showgrid p{font-size:13px;line-height:1.45;margin:0}.sidebar a{padding:10px;margin-top:8px;border:1px solid #555;border-radius:4px;color:white;background:#1e1e1e}.sidebar a:hover{background:#0078d7}.preview{color:#aaa;font-size:13px}@media(max-width:700px){body{padding:12px}.app{display:block}.sidebar{width:100%;margin-bottom:15px}.showgrid{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}</style></head><body><header class="header"><div class="logo">JustLive</div><div class="tagline">A zombie survival game where infection is not the end.</div></header><div class="app"><nav class="sidebar"><h3><img src="assets/JustLive.png" width="40" height="40" alt=""> JustLive</h3><a href="#island-overview">Island Overview</a><a href="#arrival">Your survival begins in the sky</a><a href="#survival">Start with nothing. Learn to survive.</a><a href="#wildlife">Wildlife, hunting and fishing</a><a href="#horse-care">Horse riding and care</a><a href="#crafting">Gather, craft and build</a><a href="#looting">Search vehicles and buildings</a><a href="#fishing">Fishing and bait</a><a href="#cooking">Cooking and clean water</a><a href="#food-preservation">Food preservation and canning</a><a href="#fire-protection">Fire protection and base safety</a><a href="#equipment">Equipment and daily survival</a><a href="#island-life">Island life by day and night</a><a href="#deliveries">Airdrops and special deliveries</a><a href="#rewards">Challenges, coins and shopping</a><a href="#movement">Movement and boosts</a><a href="#social">Social interaction</a><a href="#players">Other survivors and the island's rules</a><a href="#death">Death, insurance and the zombie threat</a><a href="#game-controls">Game Controls</a><a href="#pc-requirements">PC Requirements &amp; Graphics Settings</a><a href="justlive-about.html">About JustLive</a><a href="justlive-showcase.html">Showcase</a><a href="justlive-development.html">Development Page</a><a href="./?newsletter=justlive#feedback">Subscribe to Newsletter</a><a href="./#feedback">Contact</a><a href="./">Home</a></nav><main class="main"><section class="panel hero"><h1>JustLive Gameplay</h1><p>Your destination. Your decisions. Your survival.</p><p>Begin with nothing and create your own survival story on an open-world island. Explore, gather, craft and build a life while facing wildlife, other survivors and the zombie threat.</p><p>Use this guide to understand normal survival gameplay. The offline build is in internal testing; online interactions described here are planned for the future multiplayer mode. Controls and balancing may change.</p></section><section class="panel" id="island-overview"><h2>Discover the JustLive Island</h2><figure style="margin:16px auto;max-width:1000px"><a href="assets/justlive/JustLiveIsland.png" target="_blank" rel="noopener"><img src="assets/justlive/JustLiveIsland.png" alt="JustLive island overview showing towns, harbour, horse farm, military camp, mountains, river and roads" style="display:block;width:100%;height:auto;border-radius:8px"></a><figcaption style="margin-top:10px;font-size:0.9em;opacity:0.85">Current island overview from the development build. Select the map to view it at full size. Locations and environmental details may change during development.</figcaption></figure><p>Use the island map to plan your route between towns, the harbour, the horse farm and other locations. Look for useful terrain, supplies and a suitable place to establish a base.</p></section><section class="panel" id="arrival"><h2>Your survival begins in the sky</h2><p>Every first arrival and every new life after death begins aboard an aircraft above the island. Jump, steer your descent and use your parachute to choose where to land. You are not tied to fixed ground spawn points. Returning to an existing life does not trigger another airborne arrival.</p></section><section class="panel" id="survival"><h2>Start with nothing. Learn to survive.</h2><p>You arrive without clothing or survival equipment. Gather your first resources and find a backpack before crafting. You can carry food, drinks and tools in your hands even without a backpack. Protect these tools carefully: losing them can interrupt your progress. Find clothing, food and water, sleep and recover, and manage injuries as you face hostile players and zombies.</p></section><section class="panel" id="wildlife"><h2>Wildlife, hunting and fishing</h2>
+.main{min-width:0}.showgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.showgrid .card{padding:10px}.showgrid img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:5px;display:block}.showgrid h3{font-size:15px;color:#4fc3f7;margin:9px 0 4px}.showgrid p{font-size:13px;line-height:1.45;margin:0}.sidebar a{padding:10px;margin-top:8px;border:1px solid #555;border-radius:4px;color:white;background:#1e1e1e}.sidebar a:hover{background:#0078d7}.preview{color:#aaa;font-size:13px}@media(max-width:700px){body{padding:12px}.app{display:block}.sidebar{width:100%;margin-bottom:15px}.showgrid{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}
+/* JustLive navigation: current-page sections / links to other pages */
+.sidebar .nav-group-label {
+    color:#b9b9b9;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.055em;
+    text-transform:uppercase;
+    margin:16px 0 6px;
+}
+.sidebar .nav-group-label + a { margin-top:0; }
+.sidebar .nav-group-label.other-pages {
+    border-top:1px solid #4b4b4b;
+    padding-top:14px;
+    margin-top:18px;
+}
+.sidebar a.nav-section,
+.sidebar a.nav-page {
+    display:block;
+    padding:10px;
+    margin-top:8px;
+    border:1px solid #555;
+    border-radius:4px;
+    background:#1e1e1e;
+    text-decoration:none;
+    line-height:1.35;
+}
+.sidebar a.nav-section { color:#03e7fe; border-left:3px solid #03e7fe; }
+.sidebar a.nav-page { color:#fec200; border-left:3px solid #fec200; }
+.sidebar a.nav-section:hover { background:#17343b; border-color:#03e7fe; }
+.sidebar a.nav-page:hover { background:#383015; border-color:#fec200; }
+.sidebar a.nav-section:focus-visible { outline:2px solid #03e7fe; outline-offset:2px; }
+.sidebar a.nav-page:focus-visible { outline:2px solid #fec200; outline-offset:2px; }
+</style></head><body><header class="header"><div class="logo">JustLive</div><div class="tagline">A zombie survival game where infection is not the end.</div></header><div class="app"><nav class="sidebar" aria-label="JustLive navigation">
+<h3><img src="assets/JustLive.png" width="40" height="40" alt=""> JustLive</h3>
+<div class="nav-group-label">On this page</div>
+<a class="nav-section" href="#island-overview">Island Overview</a>
+<a class="nav-section" href="#arrival">Your survival begins in the sky</a>
+<a class="nav-section" href="#survival">Start with nothing. Learn to survive.</a>
+<a class="nav-section" href="#wildlife">Wildlife, hunting and fishing</a>
+<a class="nav-section" href="#horse-care">Horse riding and care</a>
+<a class="nav-section" href="#crafting">Gather, craft and build</a>
+<a class="nav-section" href="#looting">Search vehicles and buildings</a>
+<a class="nav-section" href="#fishing">Fishing and bait</a>
+<a class="nav-section" href="#cooking">Cooking and clean water</a>
+<a class="nav-section" href="#food-preservation">Food preservation and canning</a>
+<a class="nav-section" href="#fire-protection">Fire protection and base safety</a>
+<a class="nav-section" href="#equipment">Equipment and daily survival</a>
+<a class="nav-section" href="#island-life">Island life by day and night</a>
+<a class="nav-section" href="#deliveries">Airdrops and special deliveries</a>
+<a class="nav-section" href="#rewards">Challenges, coins and shopping</a>
+<a class="nav-section" href="#movement">Movement and boosts</a>
+<a class="nav-section" href="#social">Social interaction</a>
+<a class="nav-section" href="#players">Other survivors and the island's rules</a>
+<a class="nav-section" href="#death">Death, insurance and the zombie threat</a>
+<a class="nav-section" href="#game-controls">Game Controls</a>
+<a class="nav-section" href="#pc-requirements">PC Requirements &amp; Graphics Settings</a>
+<div class="nav-group-label other-pages">Other pages</div>
+<a class="nav-page" href="justlive-about.html">About JustLive</a>
+<a class="nav-page" href="justlive-showcase.html">Showcase</a>
+<a class="nav-page" href="justlive-development.html">Development Page</a>
+<a class="nav-page" href="./?newsletter=justlive#feedback">Subscribe to Newsletter</a>
+<a class="nav-page" href="./#feedback">Contact</a>
+<a class="nav-page" href="./">Home</a>
+</nav><main class="main"><section class="panel hero"><h1>JustLive Gameplay</h1><p>Your destination. Your decisions. Your survival.</p><p>Begin with nothing and create your own survival story on an open-world island. Explore, gather, craft and build a life while facing wildlife, other survivors and the zombie threat.</p><p>Use this guide to understand normal survival gameplay. The offline build is in internal testing; online interactions described here are planned for the future multiplayer mode. Controls and balancing may change.</p></section><section class="panel" id="island-overview"><h2>Discover the JustLive Island</h2><figure style="margin:16px auto;max-width:1000px"><a href="assets/justlive/JustLiveIsland.png" target="_blank" rel="noopener"><img src="assets/justlive/JustLiveIsland.png" alt="JustLive island overview showing towns, harbour, horse farm, military camp, mountains, river and roads" style="display:block;width:100%;height:auto;border-radius:8px"></a><figcaption style="margin-top:10px;font-size:0.9em;opacity:0.85">Current island overview from the development build. Select the map to view it at full size. Locations and environmental details may change during development.</figcaption></figure><p>Use the island map to plan your route between towns, the harbour, the horse farm and other locations. Look for useful terrain, supplies and a suitable place to establish a base.</p></section><section class="panel" id="arrival"><h2>Your survival begins in the sky</h2><p>Every first arrival and every new life after death begins aboard an aircraft above the island. Jump, steer your descent and use your parachute to choose where to land. You are not tied to fixed ground spawn points. Returning to an existing life does not trigger another airborne arrival.</p></section><section class="panel" id="survival"><h2>Start with nothing. Learn to survive.</h2><p>You arrive without clothing or survival equipment. Gather your first resources and find a backpack before crafting. You can carry food, drinks and tools in your hands even without a backpack. Protect these tools carefully: losing them can interrupt your progress. Find clothing, food and water, sleep and recover, and manage injuries as you face hostile players and zombies.</p></section><section class="panel" id="wildlife"><h2>Wildlife, hunting and fishing</h2>
 <p>Explore the forests, mountain slopes and lakes to discover the island's wildlife. Hunt suitable animals for meat and materials that can be used in crafting. Rabbits, wild horses, bighorn sheep and birds contribute to the living environment.</p>
 <p>Binoculars help you observe wildlife from a distance, and thermal binoculars offer another way to spot animals. Buzzards may gather around carcasses. Not every animal is a hunting target: respect protected wildlife and the rules of the island.</p>
 <p>For a quieter way to survive, fish at the lakes or travel with a horse. You can choose how you obtain your food and spend your time.</p></section><section class="panel" id="horse-care"><h2>Horse riding and care</h2>
