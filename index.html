@@ -225,6 +225,7 @@
     text-decoration:underline;
 }
 </style>
+<link rel="stylesheet" href="justlive-brand.css">
 </head> 
 
 <body class="min-h-screen bg-background text-foreground antialiased">  
@@ -320,22 +321,22 @@
 
     <article class="card card-soon">
         <div class="card-top">
-            <div class="card-icon"><img src="https://onlyregistered.github.io/appfeedback/assets/JustLive.png" alt="JustLive icon" class="app-icon"></div>
+            <div class="card-icon"><img src="https://onlyregistered.github.io/appfeedback/assets/JustLive.png" alt="JUSTLIVE icon" class="app-icon"></div>
             <span class="card-version">Offline build</span>
         </div>
 
-        <h3 class="card-title">JustLive</h3>
+        <h3 class="card-title"><span class="jl-wordmark"><span class="jl-orange">J</span><span class="jl-yellow">US</span><span class="jl-orange">T</span><span class="jl-turquoise">L</span><span class="jl-gold">IV</span><span class="jl-turquoise">E</span></span></h3>
 
         <p class="card-desc">
             A zombie survival game where infection is not the end. Begin each new life in the sky, choose where to land and survive your own way. The first offline development build is complete; online multiplayer is planned.
         </p>
 
         <div class="card-actions">
-            <a href="https://onlyregistered.github.io/appfeedback/justlive-about.html" class="btn btn-primary btn-sm">About JustLive</a>
-            <a href="justlive-gameplay.html" class="btn btn-primary btn-sm">JustLive Gameplay</a>
+            <a href="https://onlyregistered.github.io/appfeedback/justlive-about.html" class="btn btn-primary btn-sm">About JUSTLIVE</a>
+            <a href="justlive-gameplay.html" class="btn btn-primary btn-sm">JUSTLIVE Gameplay</a>
             <a href="justlive-showcase.html" class="btn btn-ghost btn-sm">Showcase</a>
             <a href="https://onlyregistered.github.io/appfeedback/justlive-development.html" class="btn btn-ghost btn-sm">Development Page</a>
-            <a href="https://justlive.fandom.com/wiki/JustLive_Wiki" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">JustLive Wiki</a>
+            <a href="https://justlive.fandom.com/wiki/JustLive_Wiki" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">JUSTLIVE Wiki</a>
         </div>
     </article>
 
@@ -431,7 +432,7 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
     <option>Reuclu.exe</option>
     <option>Playlist Index Manager</option>
     <option>Hotspot Toggle</option>
-    <option>JustLive</option>
+    <option value="JustLive">JUSTLIVE</option>
     <option>Story Website</option>
     <option>Website</option>
     <option>Other</option>
@@ -441,7 +442,7 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
       <label>What is your reason for contacting us?<select name="reason" required> 
             <option value="" disabled selected>Select a reason</option> 
             <option>Bug Report</option> <option>Feature Request</option> 
-            <option>General Contact</option> <option>JustLive Newsletter Request</option> 
+            <option>General Contact</option> <option value="JustLive Newsletter Request">JUSTLIVE Newsletter Request</option> 
             <option>Support</option> <option>Stories for Little Dreamers</option>
               <option>Question</option> <option>Other</option> 
       </select> 
@@ -449,11 +450,11 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
 </div> 
 
 <div id="justlive-newsletter-info" hidden style="margin:12px 0;">
-<p><strong>JustLive Newsletter</strong> — Receive exclusive behind-the-scenes development insights, selected gameplay previews not published on our website, and Early Access announcements.</p>
-<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="newsletter_consent" value="I agree to receive JustLive newsletter emails" disabled style="width:auto;"> I agree to receive JustLive newsletter emails from OnlyRegistered. I can withdraw my consent by contacting OnlyRegistered.</label>
-<p><strong>Optional: Future JustLive gameplay testing (Windows PC only)</strong></p>
-<p>With your permission, OnlyRegistered may use the name, email address and preferred player name supplied in this newsletter registration to create a temporary JustLive test account. If selected, you will receive an email with login instructions when Windows PC gameplay testing becomes available. No separate registration is needed. Access is not guaranteed.</p>
-<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="test_account_consent" value="I agree to use my newsletter registration details for temporary test account creation and login invitations" disabled style="width:auto;"> I agree that OnlyRegistered may use my newsletter registration details to create a temporary JustLive test account and contact me by email with login instructions.</label>
+<p><strong>JUSTLIVE Newsletter</strong> — Receive exclusive behind-the-scenes development insights, selected gameplay previews not published on our website, and Early Access announcements.</p>
+<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="newsletter_consent" value="I agree to receive JustLive newsletter emails" disabled style="width:auto;"> I agree to receive JUSTLIVE newsletter emails from OnlyRegistered. I can withdraw my consent by contacting OnlyRegistered.</label>
+<p><strong>Optional: Future JUSTLIVE gameplay testing (Windows PC only)</strong></p>
+<p>With your permission, OnlyRegistered may use the name, email address and preferred player name supplied in this newsletter registration to create a temporary JUSTLIVE test account. If selected, you will receive an email with login instructions when Windows PC gameplay testing becomes available. No separate registration is needed. Access is not guaranteed.</p>
+<label style="display:flex;align-items:center;gap:10px;"><input type="checkbox" name="test_account_consent" value="I agree to use my newsletter registration details for temporary test account creation and login invitations" disabled style="width:auto;"> I agree that OnlyRegistered may use my newsletter registration details to create a temporary JUSTLIVE test account and contact me by email with login instructions.</label>
 <label>Preferred player name<input type="text" name="player_name" maxlength="40" placeholder="Your preferred in-game name" disabled></label>
 </div>
 <label>Your Message<textarea name="message" rows="7" placeholder="Please describe your question, bug report, feature request, feedback, or suggestion..." required></textarea> </label> 
@@ -584,7 +585,7 @@ Whether you've discovered a bug, have an idea for a new feature, need help with 
             body: new FormData(form)
           });
 if (r.ok) {
-    alert(newsletterRequest ? "Thank you! Your JustLive newsletter request has been received. Subscription is subject to confirmation." : "✅ Thank you!\n\nYour message has been sent successfully.\n\nWe appreciate your feedback and will respond as soon as possible.");
+    alert(newsletterRequest ? "Thank you! Your JUSTLIVE newsletter request has been received. Subscription is subject to confirmation." : "✅ Thank you!\n\nYour message has been sent successfully.\n\nWe appreciate your feedback and will respond as soon as possible.");
     form.reset();
     syncNewsletter();
 } else {

@@ -1,0 +1,14 @@
+/* JUSTLIVE official wordmark — shared by all website pages.
+   Original game logo palette; page-specific navigation styles remain unchanged. */
+.jl-wordmark {
+    --jl-orange: #FC6303;
+    --jl-yellow: #FEC200;
+    --jl-turquoise: #03E7FE;
+    --jl-gold: #FD9F00;
+    display: inline;
+    white-space: nowrap;
+}
+.jl-wordmark .jl-orange { color: var(--jl-orange); }
+.jl-wordmark .jl-yellow { color: var(--jl-yellow); }
+.jl-wordmark .jl-turquoise { color: var(--jl-turquoise); }
+.jl-wordmark .jl-gold { color: var(--jl-gold); }
