@@ -516,6 +516,8 @@ ul {
 </style>
 
 <link rel="stylesheet" href="justlive-brand.css">
+<link rel="stylesheet" href="justlive-layout.css">
+<script src="justlive-layout.js" defer></script>
 </head>
 <body>
 
@@ -535,10 +537,14 @@ ul {
 
 <!-- SIDEBAR -->
 <nav class="sidebar" aria-label="JUSTLIVE navigation">
+<div class="jl-sidebar-heading">
 <h3>
     <img src="assets/JustLive.png" width="40" height="40" class="app-logo">
 <span class="jl-wordmark"><span class="jl-orange">J</span><span class="jl-yellow">US</span><span class="jl-orange">T</span><span class="jl-turquoise">L</span><span class="jl-gold">IV</span><span class="jl-turquoise">E</span></span>
 </h3>
+<button class="jl-nav-toggle" type="button" aria-controls="jl-nav-links" aria-expanded="false">Menu</button>
+</div>
+<div class="jl-nav-links" id="jl-nav-links">
 <div class="nav-group-label">On this page</div>
 <a class="nav-section" href="#development-areas">Current Development Progress</a>
 <a class="nav-section" href="#next-steps">Next Development Steps</a>
@@ -551,6 +557,7 @@ ul {
 <a class="nav-page" href="https://onlyregistered.github.io/appfeedback/?newsletter=justlive#feedback">Subscribe to JUSTLIVE Newsletter</a>
 <a class="nav-page" href="https://onlyregistered.github.io/appfeedback/#feedback">Contact</a>
 <a class="nav-page" href="https://onlyregistered.github.io/appfeedback">Home</a>
+</div>
 </nav>
 
 <!-- MAIN -->

@@ -1,0 +1,106 @@
+/* Shared responsive layout for the four JUSTLIVE pages.
+   Branding and page-specific content styles remain in their original files. */
+body {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1248px;
+    margin: 0 auto;
+    padding: 24px;
+    overflow-wrap: anywhere;
+    overflow-x: visible;
+}
+.app { gap: 20px; }
+.sidebar { flex: 0 0 230px; width: 230px; min-width: 0; }
+.main { flex: 1 1 0; min-width: 0; }
+.main img { max-width: 100%; }
+.main figure { max-width: 100%; }
+.grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.roleGrid { grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+.grid > *, .roleGrid > *, .showgrid > * { min-width: 0; }
+.showgrid { grid-template-columns: repeat(auto-fill, minmax(min(145px, 100%), 1fr)); }
+
+/* The desktop sidebar is always visible. Without JavaScript, the mobile
+   navigation remains visible as well, so links never become inaccessible. */
+.sidebar .jl-nav-toggle { display: none; }
+.sidebar .jl-sidebar-heading h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.jl-sidebar-heading img { flex: 0 0 40px; object-fit: contain; }
+.sidebar .jl-nav-toggle:focus-visible {
+    outline: 2px solid #03e7fe;
+    outline-offset: 3px;
+}
+
+@media (max-width: 820px) {
+    body { padding: 12px; }
+    .header { padding: 18px; margin-bottom: 12px; }
+    .logo { font-size: clamp(24px, 5vw, 32px); }
+    .tagline, .subtitle { font-size: 16px; line-height: 1.45; }
+    .app { display: block; }
+    .sidebar { width: 100%; margin-bottom: 12px; padding: 12px; }
+    .main { width: 100%; }
+    .panel { padding: 16px; margin-bottom: 12px; }
+    .hero h1 { font-size: clamp(30px, 6vw, 38px); }
+
+    .jl-sidebar-heading {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .sidebar .jl-sidebar-heading h3 {
+        margin: 0;
+        font-size: 16px;
+    }
+    .sidebar.jl-nav-ready .jl-nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: auto;
+        min-height: 44px;
+        margin: 0;
+        padding: 10px 12px;
+        font: inherit;
+        font-weight: 600;
+        color: #03e7fe;
+        white-space: nowrap;
+    }
+    .jl-nav-toggle::after {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-right: 2px solid currentColor;
+        border-bottom: 2px solid currentColor;
+        transform: rotate(45deg);
+        margin-top: -4px;
+    }
+    .jl-nav-toggle[aria-expanded="true"]::after {
+        transform: rotate(225deg);
+        margin-top: 4px;
+    }
+    .sidebar.jl-nav-ready:not(.jl-nav-open) .jl-nav-links { display: none; }
+    .sidebar a.nav-section, .sidebar a.nav-page {
+        min-height: 44px;
+        padding: 11px 12px;
+    }
+    .showgrid {
+        grid-template-columns: repeat(auto-fill, minmax(min(125px, 100%), 1fr));
+        gap: 10px;
+    }
+    .showgrid .card { padding: 10px; }
+    #in-game-screenshots .showgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .main ul, .main ol { padding-inline-start: 24px; }
+    .main table { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 480px) {
+    .panel { padding: 12px; }
+    .hero h1 { font-size: 30px; }
+    #in-game-screenshots .showgrid { grid-template-columns: minmax(0, 1fr); }
+    .showgrid h3 { font-size: 15px; }
+    .showgrid p { font-size: 14px; }
+    .to-top { left: 12px; bottom: 12px; }
+}
