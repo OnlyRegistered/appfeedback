@@ -547,6 +547,7 @@ ul {
 <div class="jl-nav-links" id="jl-nav-links">
 <div class="nav-group-label">On this page</div>
 <a class="nav-section" href="#development-areas">Current Development Progress</a>
+<a class="nav-section" href="#year-end-testing">Year-end Testing &amp; Optimisation</a>
 <a class="nav-section" href="#next-steps">Next Development Steps</a>
 <a class="nav-section" href="#release-updates">Release Updates</a>
 <div class="nav-group-label other-pages">Other pages</div>
@@ -565,9 +566,9 @@ ul {
 
 <div class="panel">
 <h1><span class="jl-wordmark"><span class="jl-orange">J</span><span class="jl-yellow">US</span><span class="jl-orange">T</span><span class="jl-turquoise">L</span><span class="jl-gold">IV</span><span class="jl-turquoise">E</span></span> Development Status</h1>
-<p>Development update: 28 December 2026.</p>
-<h2>First offline build successfully completed</h2>
-<p>JUSTLIVE has reached its first successful playable offline development build using <strong>Unity 6</strong>. This is an important milestone for our independent project. The build remains in internal development and is not yet a public release.</p>
+<p>Development update: 30 December 2026 — Year-end 2026.</p>
+<h2>Offline Build Alpha 1.0 — final preparation</h2>
+<p>JUSTLIVE closes 2026 with a playable Windows offline Alpha 1.0 built in <strong>Unity 6</strong>. The regular build on 30 December completed with zero build errors and zero warnings. The full challenge catalogue is implemented, and further improvements have been verified in isolated Windows development builds. We are preparing the first offline release; the latest changes still need to be included in the final combined build and verified through release testing. No public release has been announced yet.</p>
 <p><a href="https://youtu.be/aQEhyo_T3fs" target="_blank" rel="noopener noreferrer">JUSTLIVE – Offline Build Alpha 1.0 | Official Gameplay Trailer</a></p>
 <p>The following overview records the systems developed so far. Individual features still require refinement, testing and balancing.</p>
 </div>
@@ -597,7 +598,7 @@ ul {
 </div>
 <div class="role">
 <div class="role-title">Economy and supplies</div>
-<p>Daily survival challenges, JUSTLIVE Coins (JLC), supply deliveries, equipment purchases and survival insurance are part of the developing economy. Balancing and testing continue.</p>
+<p>The full catalogue of <strong>48 active survival challenges</strong> is implemented, with daily offers, permanently recorded completions, repeatable tasks, milestones and JUSTLIVE Coin (JLC) rewards. The Challenge Handbook unlocks after the first completed challenge. Supply deliveries, equipment purchases and survival insurance are part of the developing economy.</p>
 </div>
 <div class="role">
 <div class="role-title">Base protection and world rules</div>
@@ -609,9 +610,34 @@ ul {
 </div>
 <div class="role">
 <div class="role-title">Performance and atmosphere</div>
-<p>Environmental sound, camera and movement refinements, vegetation distance management and graphics optimisation are part of ongoing internal playtesting, with performance on modest Windows PCs a priority.</p>
+<p>Environmental sound, movement, vegetation, shared building materials, texture streaming and memory management have received targeted improvements. Water collection and ripple effects have also been tested and refined while preserving gameplay and the existing appearance of water.</p>
 </div>
 </div>
+<a href="#main" class="to-navigation" aria-label="Back to navigation"> ↑</a>
+</div>
+
+<div class="panel" id="year-end-testing">
+<h2>Year-end Testing &amp; Optimisation</h2>
+<p>Our final development update for 2026 focuses on stability, responsiveness and consistent gameplay rather than adding unnecessary complexity.</p>
+<div class="roleGrid">
+<div class="role">
+<div class="role-title">Challenge system completed</div>
+<p>All 48 challenge definitions passed automated state and event tests. The wider challenge and account regression suite passed 2,991 checks in the Unity Editor and Windows standalone test build. Challenge progress, rewards, completion history and repeatable tasks were checked; full manual playthroughs remain part of ongoing testing.</p>
+</div>
+<div class="role">
+<div class="role-title">Water and survival</div>
+<p>Water collection now requires a valid shallow-water position or a water pump. Three seconds per empty bottle, filling sounds and cancellation behaviour were checked in the actual game world. All 64 checks passed in the corrected Windows test build.</p>
+</div>
+<div class="role">
+<div class="role-title">Water effects</div>
+<p>Water ripple calculations and resource reuse were optimised without changing the existing appearance or gameplay rules. All 32 automated checks passed, and nine isolated before-and-after render pairs matched pixel for pixel.</p>
+</div>
+<div class="role">
+<div class="role-title">Graphics and memory</div>
+<p>Identical town building materials are reused, selected building textures use distance-based streaming, and redundant challenge and account processing has been reduced. The four graphics presets were checked in standalone development tests on integrated Intel graphics. <a href="justlive-gameplay.html#pc-requirements">See the development performance measurements.</a></p>
+</div>
+</div>
+<p>These results describe targeted internal tests, not a guarantee of final frame rates or an exhaustive playthrough. We will verify the combined release build before making it available.</p>
 <a href="#main" class="to-navigation" aria-label="Back to navigation"> ↑</a>
 </div>
 
@@ -620,7 +646,7 @@ ul {
 <div class="roleGrid">
 <div class="role">
 <div class="role-title">Offline playtesting</div>
-<p>Continue testing the first offline build, improving usability, balancing survival systems and resolving bugs. Three AI-controlled survivors are planned for offline play only.</p>
+<p>Complete the remaining optimisation and release checks, produce an updated Windows offline Alpha build, and test the complete survival experience. Three AI-controlled survivors remain planned for offline play only.</p>
 </div>
 <div class="role">
 <div class="role-title">Online multiplayer</div>
@@ -628,7 +654,7 @@ ul {
 </div>
 <div class="role">
 <div class="role-title">Early Access preparation</div>
-<p>Continue stability and performance testing, refine equipment and clothing, prepare Windows PC gameplay testing and update the community as milestones are reached.</p>
+<p>Finish release-readiness testing, continue balancing and polish, and prepare Windows PC gameplay testing. The initial offline release and later multiplayer milestones will be announced when ready.</p>
 </div>
 </div>
 <p>Our current target for the first Early Access release remains mid-2027, subject to development progress and testing.</p>
